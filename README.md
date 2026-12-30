@@ -93,6 +93,7 @@ The HTTP routes are an unauthenticated test surface; runtime state is process-lo
 
 ## Documentation & Threat Model
 
+- Engineering pitch deck (9 slides, 16:9 PDF): [docs/Latch_Pitch_Deck.pdf](docs/Latch_Pitch_Deck.pdf)
 - Security guarantees, trust assumptions, and explicit non-goals: [THREAT_MODEL.md](THREAT_MODEL.md)
 - Architectural decisions (integer cents, pure TS SHA-256, monotonic taint lattice, bound approvals, compensating reversals): [docs/DECISIONS.md](docs/DECISIONS.md)
 
@@ -106,3 +107,7 @@ The HTTP routes are an unauthenticated test surface; runtime state is process-lo
 - [TypeScript](https://www.typescriptlang.org/) (`5.9.2`) — Strict static type checking
 - [Vitest](https://vitest.dev/) (`3.2.4`) — Deterministic unit, SSR, and fuzz test runner
 - [tsx](https://github.com/privatenumber/tsx) (`4.23.18`) — TypeScript execution for `scripts/latch-cli.ts`
+
+## License
+
+MIT — see [LICENSE](LICENSE).
