@@ -6,3 +6,4 @@ coverage/
 .latch/
 .env*
 *.tsbuildinfo
+.vercel

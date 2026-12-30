@@ -5,7 +5,7 @@ Every tool call passes a 5-stage fail-closed verification pipeline over safe int
 
 ## Live Demo
 
-- Production URL: Pending Vercel deployment (populated upon deployment)
+- Production URL: https://latch-green.vercel.app
 
 ## Architecture: 5-Stage Fail-Closed Pipeline
 
